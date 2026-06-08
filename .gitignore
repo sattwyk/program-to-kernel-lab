@@ -1,0 +1,28 @@
+**/build/
+labs/sandbox/*.txt
+*.o
+*.strace
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Tool caches
+.cache/
+.pytest_cache/
+compile_commands.json
+
+# Generated binaries and debug artifacts
+core
+core.*
+*.elf
+*.bin
+*.iso
+*.img
+*.map
+*.dSYM/

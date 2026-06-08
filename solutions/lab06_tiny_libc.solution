@@ -1,0 +1,24 @@
+Key pieces only:
+
+```c
+static long adapt_raw_return(long raw) {
+    if (raw < 0 && raw >= -4095) {
+        tiny_errno = (int)-raw;
+        return -1;
+    }
+    return raw;
+}
+```
+
+The raw syscall helpers can use the same inline assembly pattern from `lab05_raw_syscall.c.solution`.
+
+For `tiny_exit`:
+
+```c
+void tiny_exit(int status) {
+    (void)tiny_raw_syscall1(TINY_SYS_exit, status);
+    for (;;) {
+    }
+}
+```
+

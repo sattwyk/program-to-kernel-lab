@@ -1,0 +1,14 @@
+.equ SYS_exit, 60
+
+.section .text
+.global _start
+.type _start, @function
+
+_start:
+    mov $SYS_exit, %rax
+    mov $42, %rdi
+    syscall
+
+1:
+    jmp 1b
+
