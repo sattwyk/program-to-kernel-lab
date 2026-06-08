@@ -26,6 +26,8 @@ Keep this map nearby, but do not memorize it up front. Each lab makes one edge v
 
 ## Start Here
 
+Before the first lab, skim [PREREQUISITES.md](PREREQUISITES.md). It gives the background vocabulary, tool usage, ABI facts, and references you need without giving away the TODO implementations.
+
 Build and run the starter demos:
 
 ```sh
